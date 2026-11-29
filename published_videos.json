@@ -3970,5 +3970,29 @@
         "reason": "Today is Saturday (2026-11-28). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-11-29)."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20261014134535.mp4",
+    "title": "See the Flow in This Smart Floor Plan! \ud83c\udfe0\ud83d\udcd0\u2728",
+    "description": "Step into a modern floor plan built for effortless zoning and clear traffic flow, where each transition feels intentional and calm. The layout balances everyday functionality\u2014daily-use spaces stay connected, while quieter rooms maintain their own retreat. With thoughtful spatial harmony and efficient circulation, this design turns square footage into a home that feels intuitive from day one. Want to build something like this\u2014what\u2019s your must-have room for a perfect flow?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-11-29T01:15:48.776416+00:00",
+    "youtube_published_at": "2026-11-29T01:15:48.776416+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "V9RRpF4UQB0",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/V9RRpF4UQB0",
+        "title": "See the Flow in This Smart Floor Plan! \ud83c\udfe0\ud83d\udcd0\u2728 #Shorts"
+      }
+    ]
   }
 ]
