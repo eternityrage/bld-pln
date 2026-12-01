@@ -4084,5 +4084,27 @@
         "reason": "YouTube has ALREADY published today (Monday, 2026-11-30). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20261024200136_5.mp4",
+    "title": "Flow Smarter in This Modern Floor Plan! \ud83c\udfe0\ud83d\udcd0\u2728",
+    "description": "Step into a design built for real-life movement\u2014zoned layouts that streamline everyday traffic flow from entry to living, kitchen, and beyond. The spatial harmony balances open sightlines with defined functions, helping each room feel purposeful while maintaining a calm, modern rhythm. From efficient circulation paths to thoughtful adjacency choices, this blueprint shows how smart planning turns square footage into comfort and style. What\u2019s your biggest priority in a floor plan\u2014privacy, openness, or walkability?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-01T01:44:33.173378+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Tuesday (2026-12-01). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Wednesday (2026-12-02)."
+      }
+    ]
   }
 ]
