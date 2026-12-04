@@ -4262,5 +4262,29 @@
         "reason": "Today is Thursday (2026-12-03). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Friday (2026-12-04)."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20261024200136_3.mp4",
+    "title": "This Floor Plan Flows Like a Dream! \ud83c\udfe0\ud83d\udcd0\u2728",
+    "description": "PlanView Lens breaks down how smart zoning shapes a home\u2019s daily rhythm\u2014placing shared spaces for effortless connection and private rooms for true retreat. You\u2019ll see how traffic flow reduces bottlenecks, keeping movement smooth from entry to living, dining, and functional hubs. The layout balances modern spatial harmony with practical room functionality, creating a plan that feels open, intuitive, and future-ready. Want a blueprint that works as beautifully as it looks?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-04T05:12:26.402914+00:00",
+    "youtube_published_at": "2026-12-04T05:12:26.402914+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "d_HfcOaSrng",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/d_HfcOaSrng",
+        "title": "This Floor Plan Flows Like a Dream! \ud83c\udfe0\ud83d\udcd0\u2728 #Shorts"
+      }
+    ]
   }
 ]
