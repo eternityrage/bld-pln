@@ -4622,5 +4622,27 @@
         "reason": "YouTube has ALREADY published today (Wednesday, 2026-12-09). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20261014134535_5.mp4",
+    "title": "Blueprint Genius: Smart Zoning & Flow in This Floor Plan! \ud83c\udfe0\ud83d\udcd0",
+    "description": "This architectural floor plan is all about functional zoning\u2014public and private spaces are separated to keep everyday movement smooth and intentional. The traffic flow is designed to minimize bottlenecks, guiding footpaths naturally from entry through living areas and into quiet zones. Notice how the layout balances room utility with modern spatial harmony, supporting both open interaction and practical privacy. Would you build this layout\u2014rate it 1-10 in the comments and tag someone planning their dream home!\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-10T02:53:15.342678+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Thursday (2026-12-10). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Friday (2026-12-11)."
+      }
+    ]
   }
 ]
