@@ -4756,5 +4756,27 @@
         "reason": "YouTube has ALREADY published today (Friday, 2026-12-11). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_24b469a4.mp4",
+    "title": "This Smart Floor Plan Nails Zoning & Flow! \ud83c\udfe0\ud83d\udcd0\u2699\ufe0f",
+    "description": "PlanView Lens breaks down how this architectural layout uses functional zoning to keep everyday movement intuitive\u2014from efficient entry transitions to clean room adjacency. Notice the traffic flow design: circulation paths minimize backtracking while balancing privacy and openness across shared and private spaces. Every blueprint choice supports modern spatial harmony, pairing practical layouts with a sharp, engineering-informed footprint. What\u2019s your rating for this zoning strategy\u20141-10 in the comments?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-12T05:44:54.321655+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Saturday (2026-12-12). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-13)."
+      }
+    ]
   }
 ]
