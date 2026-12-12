@@ -4778,5 +4778,27 @@
         "reason": "Today is Saturday (2026-12-12). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-13)."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20260918094406_2.mp4",
+    "title": "This Floor Plan\u2019s Zoning Is Pure Engineering Magic! \ud83c\udfe0\ud83d\udcd0\u2728",
+    "description": "PlanView Lens breaks down an architectural floor plan built for modern spatial harmony\u2014where functional zoning controls every transition from entry to living, dining, and utility zones. Notice how the layout streamlines traffic flow, reducing dead-end paths while keeping sightlines and movement intuitive. Clever placement of key rooms improves day-to-day usability, turning a blueprint into a truly livable design. What\u2019s your go-to test for a \u201csmart\u201d layout\u2014flow, privacy, or functionality?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-12T10:38:35.275385+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Saturday (2026-12-12). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-13)."
+      }
+    ]
   }
 ]
