@@ -4822,5 +4822,29 @@
         "reason": "Today is Saturday (2026-12-12). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-13)."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20260918094405_2.mp4",
+    "title": "PlanView Lens: Floor Plan Magic for Modern Flow \ud83c\udfe0\ud83d\udcd0\u2728",
+    "description": "Step into a layout built for real-life rhythm\u2014zoning that keeps spaces purposeful while boosting everyday traffic flow. From entry to living areas, the circulation feels intuitive, reducing dead-ends and creating smooth transitions. With thoughtful spatial harmony and clean blueprint logic, this design turns square footage into a dream-home experience. What\u2019s your must-have room zone\u2014private retreat, open kitchen hub, or flexible flex-space? Drop your pick in the comments!\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-13T04:18:44.758792+00:00",
+    "youtube_published_at": "2026-12-13T04:18:44.758792+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "Dn7ncPHCCmc",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/Dn7ncPHCCmc",
+        "title": "PlanView Lens: Floor Plan Magic for Modern Flow \ud83c\udfe0\ud83d\udcd0\u2728 #Shorts"
+      }
+    ]
   }
 ]
