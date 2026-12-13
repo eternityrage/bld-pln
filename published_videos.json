@@ -4868,5 +4868,27 @@
         "reason": "YouTube has ALREADY published today (Sunday, 2026-12-13). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_in_architectural_a\u2026_20260923015126.mp4",
+    "title": "Blueprint Beauty Unfolds: Precision Architecture Inside \ud83d\udcd0\ud83c\udfdb\ufe0f",
+    "description": "Welcome to PlanView Lens\u2014where every line of the architectural blueprint supports a clear structural story. Watch the design flow take shape from site-ready layout principles to room-by-room functionality, balancing elegance with buildable realism. From refined circulation paths to thoughtfully planned spaces, this visionary layout spotlights architectural precision and construction-ready clarity. What part of this plan would you want to live in first\u2014kitchen, living, or master suite?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-13T19:05:38.373706+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "YouTube has ALREADY published today (Sunday, 2026-12-13). Policy: Maximum once a day on allowed days."
+      }
+    ]
   }
 ]
