@@ -4890,5 +4890,29 @@
         "reason": "YouTube has ALREADY published today (Sunday, 2026-12-13). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_cliffside_\u2026_20261027022830.mp4",
+    "title": "Zoning Genius in This Modern Floor Plan! \ud83d\udcd0\ud83c\udfe1",
+    "description": "PlanView Lens breaks down modern building design with a focus on smart space planning and construction-ready accuracy. Watch how the zoning flows\u2014public-to-private transitions, efficient circulation, and functional room placement that supports real-world build precision. From blueprint-level detail to layout clarity, this design highlights engineering insight behind a cleaner, more intentional home footprint. Tag someone building their dream space\u2014what\u2019s your favorite part of this plan?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-14T03:41:58.428817+00:00",
+    "youtube_published_at": "2026-12-14T03:41:58.428817+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "CqvzaCpoFDs",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/CqvzaCpoFDs",
+        "title": "Zoning Genius in This Modern Floor Plan! \ud83d\udcd0\ud83c\udfe1 #Shorts"
+      }
+    ]
   }
 ]
