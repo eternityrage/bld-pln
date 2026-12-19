@@ -5270,5 +5270,27 @@
         "reason": "YouTube has ALREADY published today (Friday, 2026-12-18). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_walking_through_floor_plan_20260918094404.mp4",
+    "title": "Zoning Genius in This Floor Plan! \ud83c\udfe0\ud83d\udcd0\u2699\ufe0f",
+    "description": "This architectural floor plan smartly maps zoning to keep daily traffic smooth\u2014public spaces flow seamlessly while private rooms stay insulated and intentional. Notice how functional adjacencies reduce wasted movement, tightening circulation paths for a more efficient footprint. The result is modern spatial harmony: every room earns its place, from structured entry transitions to practical layout balances that support real construction logic. What zoning feature would you prioritize in your own build\u2014privacy, open flow, or efficient circulation?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-19T10:01:43.023786+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "Today is Saturday (2026-12-19). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-20)."
+      }
+    ]
   }
 ]
