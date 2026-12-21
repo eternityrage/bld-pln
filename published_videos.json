@@ -5404,5 +5404,29 @@
         "reason": "YouTube has ALREADY published today (Sunday, 2026-12-20). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20260918094401.mp4",
+    "title": "This Floor Plan Solves Traffic Flow Like a Pro! \ud83c\udfe0\ud83d\udcd0",
+    "description": "PlanView Lens breaks down a modern architectural floor plan built for functional zoning\u2014public spaces, private rooms, and service areas are separated with intent to reduce cross-traffic. The layout keeps circulation efficient, guiding movement with smart sightlines and practical door placement. From room adjacency to load-bearing realism, this blueprint balances engineering logic with spatial harmony for a clean, livable rhythm.\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-21T11:46:44.454932+00:00",
+    "youtube_published_at": "2026-12-21T11:46:44.454932+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "XKyCCRX9iLU",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/XKyCCRX9iLU",
+        "title": "This Floor Plan Solves Traffic Flow Like a Pro! \ud83c\udfe0\ud83d\udcd0 #Shorts"
+      }
+    ]
   }
 ]
