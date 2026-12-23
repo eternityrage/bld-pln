@@ -5562,5 +5562,27 @@
         "reason": "YouTube has ALREADY published today (Wednesday, 2026-12-23). Policy: Maximum once a day on allowed days."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20261014134535_12.mp4",
+    "title": "This Floor Plan Nails Zoning & Flow! \ud83c\udfe0\ud83d\udcd0\u26a1",
+    "description": "PlanView Lens breaks down this architectural floor plan like an engineer: functional zoning is handled with clean separations so living, services, and private spaces don\u2019t fight for traffic. Notice how entry-to-core circulation keeps movement efficient, reducing dead space while improving everyday usability. The layout balances practical flow with modern spatial harmony\u2014creating rooms that feel connected but intentionally organized. What\u2019s your favorite part of this zoning strategy\u2014rate it 1-10 in the comments and tag someone building their dream home! #planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-23T19:04:23.199955+00:00",
+    "youtube_published_at": null,
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "skipped",
+        "platform": "youtube",
+        "reason": "YouTube has ALREADY published today (Wednesday, 2026-12-23). Policy: Maximum once a day on allowed days."
+      }
+    ]
   }
 ]
