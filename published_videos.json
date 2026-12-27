@@ -5784,5 +5784,29 @@
         "reason": "Today is Saturday (2026-12-26). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Sunday (2026-12-27)."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_industrial\u2026_20261026042423.mp4",
+    "title": "Modern Dream Home Layout Unpacked! \ud83d\udcd0\ud83c\udfe1\u2728",
+    "description": "Step into PlanView Lens for a clear, professional breakdown of modern building design and smart space planning. We analyze how the floor plan supports everyday functionality\u2014guiding you from entry flow to living spaces with intentional layout decisions. You\u2019ll also see construction precision in action, highlighting design details that make the build feel cohesive and efficient. Want to build a layout like this\u2014what\u2019s the one room you\u2019d design first?\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-27T11:08:34.880658+00:00",
+    "youtube_published_at": "2026-12-27T11:08:34.880658+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "RVa-stAW0ko",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/RVa-stAW0ko",
+        "title": "Modern Dream Home Layout Unpacked! \ud83d\udcd0\ud83c\udfe1\u2728 #Shorts"
+      }
+    ]
   }
 ]
