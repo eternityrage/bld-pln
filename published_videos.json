@@ -5964,5 +5964,29 @@
         "reason": "Today is Tuesday (2026-12-29). Policy: YouTube publishes ONLY on Monday, Wednesday, Friday, and Sunday. Next scheduled YouTube publish is Wednesday (2026-12-30)."
       }
     ]
+  },
+  {
+    "filename": "People_moving_through_floor_plan_20260918094403.mp4",
+    "title": "This Floor Plan Nails Flow & Zoning! \ud83c\udfe0\ud83d\udcd0\u2728",
+    "description": "Step into a modern layout where functional zoning guides every movement\u2014bringing smooth traffic flow from entry to living spaces with intentional spatial harmony. Room adjacencies are designed for everyday efficiency, keeping sightlines open while balancing privacy in the quieter zones. Whether you\u2019re dreaming of a clean blueprint or planning real construction, this plan showcases thoughtful organization that feels both practical and inspiring. Rate this layout 1-10 in the comments\u2014and tag someone building their dream home!\n\n#planviewlens #architecture #floorplan #housedesign #buildingplans #civilengineering #architecturaldesign #construction #interiordesign #shorts #reels",
+    "published_at": "2026-12-30T01:23:28.066517+00:00",
+    "youtube_published_at": "2026-12-30T01:23:28.066517+00:00",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story"
+      },
+      {
+        "status": "success",
+        "id": "MJeWM3m3moM",
+        "platform": "youtube",
+        "url": "https://youtube.com/shorts/MJeWM3m3moM",
+        "title": "This Floor Plan Nails Flow & Zoning! \ud83c\udfe0\ud83d\udcd0\u2728 #Shorts"
+      }
+    ]
   }
 ]
